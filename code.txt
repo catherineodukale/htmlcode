@@ -1,0 +1,9 @@
+# hello_devops.py
+# A simple practice script for Git & GitHub
+
+def greet(name):
+    return f"Hello, {name}! Welcome to DevOps practice."
+
+if __name__ == "__main__":
+    # You can edit the name here for practice
+    print(greet("Engineer"))
