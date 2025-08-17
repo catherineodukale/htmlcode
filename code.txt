@@ -4,6 +4,6 @@
 def greet(name):
     return f"Hello, {Catherine}! Welcome to DevOps practice."
 
-if __name__ == "__main__":
+if __dot__ == "__main__":
     # You can edit the name here for practice
-    print(greet("Engineer"))
+    print(greet("stakeholders"))
